@@ -10,12 +10,14 @@ Un honeypot déployé dans un réseau simulé sous GNS3, et un tableau de bord w
 
 <br/>
 
-!\[Statut](https://img.shields.io/badge/statut-en%20construction-F59E0B?style=for-the-badge)
-!\[Honeypot](https://img.shields.io/badge/honeypot-Cowrie-06B6D4?style=for-the-badge)
-!\[Simulation](https://img.shields.io/badge/simulation-GNS3-1E40AF?style=for-the-badge)
-!\[Docker](https://img.shields.io/badge/conteneurs-Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
-!\[Django](https://img.shields.io/badge/backend-Django-092E20?style=for-the-badge\&logo=django\&logoColor=white)
-!\[IUT](https://img.shields.io/badge/IUT-Ngaound%C3%A9r%C3%A9-0F9D8A?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/statut-en%20construction-F59E0B?style=for-the-badge" alt="Statut" />
+  <img src="https://img.shields.io/badge/honeypot-Cowrie-06B6D4?style=for-the-badge" alt="Honeypot" />
+  <img src="https://img.shields.io/badge/simulation-GNS3-1E40AF?style=for-the-badge" alt="Simulation" />
+  <img src="https://img.shields.io/badge/conteneurs-Docker-2496ED?style=for-the-badge\&amp;logo=docker\&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/backend-Django-092E20?style=for-the-badge\&amp;logo=django\&amp;logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/IUT-Ngaound%C3%A9r%C3%A9-0F9D8A?style=for-the-badge" alt="IUT" />
+</p>
 
 <br/>
 
